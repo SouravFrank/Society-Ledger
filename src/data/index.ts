@@ -2,6 +2,10 @@ import type { FinancialStatement, MeetingMinute } from "@/lib/types";
 
 export const meetingMinutes: MeetingMinute[] = [
   {
+    date: "2026-11-21",
+    url: "https://drive.google.com/file/d/1TzZbDSa4BHPPJQRRdNpJ5AqFPPaszXuQ/preview",
+  },
+  {
     date: "2025-09-07",
     url: "https://drive.google.com/file/d/1AFp_QCIU-Gx5sF2UfjVwDJiL0405Rax_/preview",
   },
