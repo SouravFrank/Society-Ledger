@@ -22,7 +22,7 @@ export const meetingMinutes: MeetingMinute[] = [
 export const financialStatements: FinancialStatement[] = [
   {
     period: "2026-11",
-    url: "https://drive.google.com/file/d/1EfzFz_V9qo41kHOIINxwCgwQxCIt6snu/preview",
+    url: "https://drive.google.com/file/d/1__Q_vwiqFV1w8gATaiLY_puiEZwctbZZ/preview",
   },
   {
     period: "2026-10",
@@ -30,7 +30,7 @@ export const financialStatements: FinancialStatement[] = [
   },
   {
     period: "2026-09",
-    url: "https://drive.google.com/file/d/1QiuL0Etsgsptt_F2etPA-u8-fLUci1iO/preview",
+    url: "https://drive.google.com/file/d/1pk6zHBNfahoUzGHO8PTuxuvW03VgwnW3/preview",
   },
   {
     period: "2026-08",
